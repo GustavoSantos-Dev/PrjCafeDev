@@ -1,0 +1,12 @@
+com\Gustavo\proj\dto\PedidoDTO.class
+com\Gustavo\proj\controllers\PedidoController.class
+com\Gustavo\proj\entities\Cliente.class
+com\Gustavo\proj\PrjCafeteriaApplication.class
+com\Gustavo\proj\services\PedidoService.class
+com\Gustavo\proj\dto\ClienteDTO.class
+com\Gustavo\proj\entities\Pedido.class
+com\Gustavo\proj\controllers\ClienteController.class
+com\Gustavo\proj\repositories\PedidoRepository.class
+com\Gustavo\proj\config\SwaggerConfig.class
+com\Gustavo\proj\services\ClienteService.class
+com\Gustavo\proj\repositories\ClienteRepository.class
